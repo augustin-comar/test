@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Augustin Comar — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">AC</div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">À propos</a></li>
+      <li><a href="#education" class="nav-link">Formation</a></li>
+      <li><a href="#experience" class="nav-link">Expériences</a></li>
+      <li><a href="#passions" class="nav-link">Passions</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mobile-link">À propos</a></li>
+      <li><a href="#education" class="mobile-link">Formation</a></li>
+      <li><a href="#experience" class="mobile-link">Expériences</a></li>
+      <li><a href="#passions" class="mobile-link">Passions</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-label reveal-up">Étudiant IÉSEG · Paris</div>
+      <h1 class="hero-name reveal-up delay-1">
+        <span class="line">Augustin</span>
+        <span class="line accent-text">Comar</span>
+      </h1>
+      <p class="hero-tagline reveal-up delay-2">
+        Futur entrepreneur passionné par l'innovation,<br/>
+        le design et l'impact positif.
+      </p>
+      <div class="hero-cta reveal-up delay-3">
+        <a href="#about" class="btn btn-primary">Découvrir mon profil</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+      <div class="hero-scroll reveal-up delay-4">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-photo-wrap reveal-right">
+      <div class="photo-ring"></div>
+      <div class="photo-ring photo-ring-2"></div>
+      <img src="images/IMG_0977 2.JPG" alt="Augustin Comar" class="hero-photo" onerror="this.parentElement.classList.add('no-photo')" />
+      <div class="photo-placeholder">
+        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="36" r="18" fill="currentColor" opacity="0.5"/>
+          <path d="M10 90c0-22 18-36 40-36s40 14 40 36" stroke="currentColor" stroke-width="4" fill="none" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="photo-badge">
+        <span>🎓</span> IÉSEG PGE
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 — À propos</span>
+        <h2 class="section-title">Un profil <em>polyvalent</em>,<br/>une vision <em>entrepreneuriale</em>.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="lead">Je suis Augustin Comar, étudiant en première année du Programme Grande École à l'IÉSEG School of Management — l'une des 10 meilleures écoles de commerce en France.</p>
+          <p>Passionné par l'innovation et l'impact sociétal, je construis mon parcours à l'intersection du business, de la créativité et de l'entrepreneuriat. Chaque expérience — qu'elle soit académique, professionnelle ou personnelle — nourrit ma vision d'un management moderne et humain.</p>
+          <div class="skills-row">
+            <div class="skill-chip">Gestion de projet</div>
+            <div class="skill-chip">Coordination d'équipe</div>
+            <div class="skill-chip">Adaptabilité</div>
+            <div class="skill-chip">Service client</div>
+            <div class="skill-chip">Communication</div>
+          </div>
+        </div>
+        <div class="about-stats reveal-right">
+          <div class="stat-card glass">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Langues</div>
+            <div class="stat-detail">FR · EN · ES</div>
+          </div>
+          <div class="stat-card glass">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Expériences</div>
+            <div class="stat-detail">Pro & associatif</div>
+          </div>
+          <div class="stat-card glass accent">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Ambition</div>
+            <div class="stat-detail">Entrepreneuriat</div>
+          </div>
+          <div class="lang-card glass">
+            <div class="lang-item">
+              <span class="lang-name">Français</span>
+              <div class="lang-bar"><div class="lang-fill" style="--w:100%"></div></div>
+              <span class="lang-level">Natif</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">Anglais</span>
+              <div class="lang-bar"><div class="lang-fill" style="--w:80%"></div></div>
+              <span class="lang-level">Courant</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">Espagnol</span>
+              <div class="lang-bar"><div class="lang-fill" style="--w:30%"></div></div>
+              <span class="lang-level">Débutant</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section education dark-section" id="education">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">02 — Formation</span>
+        <h2 class="section-title">Parcours <em>académique</em>.</h2>
+      </div>
+      <div class="edu-timeline">
+
+        <div class="edu-card glass-dark reveal-up">
+          <div class="edu-year-badge">2025 — Présent</div>
+          <div class="edu-card-inner">
+            <div class="edu-logo-wrap">
+              <div class="edu-icon">🏛️</div>
+            </div>
+            <div class="edu-content">
+              <div class="edu-meta">Programme Grande École · 1ère année</div>
+              <h3 class="edu-name">IÉSEG School of Management</h3>
+              <p class="edu-desc">L'une des 10 meilleures écoles de commerce françaises, détenant la <strong>triple accréditation internationale</strong> (EQUIS, AACSB, AMBA). Le programme forme des managers opérationnels, créatifs et visionnaires dans un environnement très international.</p>
+              <div class="edu-tags">
+                <span class="edu-tag">EQUIS</span>
+                <span class="edu-tag">AACSB</span>
+                <span class="edu-tag">AMBA</span>
+                <span class="edu-tag">Top 10 France</span>
+              </div>
+              <div class="edu-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Socle de la Grande Arche, 1 Parvis de La Défense, 92044 Paris-La Défense
+              </div>
+              <a href="https://www.ieseg.fr" target="_blank" class="edu-link">ieseg.fr ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-connector">
+          <div class="connector-line"></div>
+          <div class="connector-dot"></div>
+        </div>
+
+        <div class="edu-card glass-dark reveal-up delay-1">
+          <div class="edu-year-badge">Bac 2025</div>
+          <div class="edu-card-inner">
+            <div class="edu-logo-wrap">
+              <div class="edu-icon">📚</div>
+            </div>
+            <div class="edu-content">
+              <div class="edu-meta">Baccalauréat Général</div>
+              <h3 class="edu-name">Lycée Sainte Jeanne Élisabeth</h3>
+              <p class="edu-desc">Établissement privé catholique renommé situé au cœur du <strong>7ème arrondissement de Paris</strong>, offrant un cadre d'excellence de la 6ème à la Terminale. Spécialités choisies : Mathématiques, Physique-Chimie.</p>
+              <div class="edu-tags">
+                <span class="edu-tag">Mathématiques</span>
+                <span class="edu-tag">Physique-Chimie</span>
+                <span class="edu-tag">Paris 7e</span>
+              </div>
+              <div class="edu-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                8 rue Maurice de la Sizeranne, 75007 Paris
+              </div>
+              <a href="http://www.ste-jeanne-elisabeth.com" target="_blank" class="edu-link">ste-jeanne-elisabeth.com ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 — Expériences</span>
+        <h2 class="section-title">Du terrain <em>au leadership</em>.</h2>
+      </div>
+      <div class="exp-grid">
+
+        <div class="exp-card glass reveal-up">
+          <div class="exp-header">
+            <div class="exp-icon-wrap unicef">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="exp-header-text">
+              <div class="exp-date">2024 – 2025</div>
+              <h3 class="exp-title">Ambassadeur</h3>
+              <div class="exp-company">UNICEF France</div>
+            </div>
+          </div>
+          <p class="exp-desc">Lead sur la coordination des campagnes de collecte de fonds et de sensibilisation. Rôle de pivot entre les équipes permanentes et le réseau de bénévoles, avec une forte responsabilité en planification de projets et communication stratégique.</p>
+          <div class="exp-skills">
+            <span>Leadership</span><span>Fundraising</span><span>Communication</span>
+          </div>
+          <div class="exp-location">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            3 Rue Duguay Trouin, 75006 Paris
+            <a href="https://www.unicef.fr" target="_blank" class="exp-link">unicef.fr ↗</a>
+          </div>
+        </div>
+
+        <div class="exp-card glass reveal-up delay-1">
+          <div class="exp-header">
+            <div class="exp-icon-wrap sport">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+            </div>
+            <div class="exp-header-text">
+              <div class="exp-date">Août 2023</div>
+              <h3 class="exp-title">Animateur de groupe</h3>
+              <div class="exp-company">Sporting Club de Cabourg</div>
+            </div>
+          </div>
+          <p class="exp-desc">Responsable de l'organisation et de l'animation d'activités sportives pour des enfants et adolescents. Garant de la sécurité des mineurs, de leur engagement et de la coordination logistique lors des événements estivaux.</p>
+          <div class="exp-skills">
+            <span>Animation</span><span>Sécurité</span><span>Logistique</span>
+          </div>
+          <div class="exp-location">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            13 Avenue des Voiliers, 14390 Cabourg
+            <a href="https://www.sportingclubcabourg.com" target="_blank" class="exp-link">sportingclubcabourg.com ↗</a>
+          </div>
+        </div>
+
+        <div class="exp-card glass reveal-up delay-2">
+          <div class="exp-header">
+            <div class="exp-icon-wrap food">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <div class="exp-header-text">
+              <div class="exp-date">Juin – Juil. 2022</div>
+              <h3 class="exp-title">Serveur</h3>
+              <div class="exp-company">Les Foodelles</div>
+            </div>
+          </div>
+          <p class="exp-desc">Excellence du service client lors de prestations événementielles haut de gamme. Mise en valeur des produits gastronomiques, gestion de salle et responsabilité de l'installation et du rangement des espaces de réception.</p>
+          <div class="exp-skills">
+            <span>Service premium</span><span>Événementiel</span><span>Rigueur</span>
+          </div>
+          <div class="exp-location">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            13 rue d'Estienne d'Orves, 92130 Issy-les-Moulineaux
+            <a href="http://www.lesfoodelles.com" target="_blank" class="exp-link">lesfoodelles.com ↗</a>
+          </div>
+        </div>
+
+        <div class="exp-card glass reveal-up delay-3">
+          <div class="exp-header">
+            <div class="exp-icon-wrap archi">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div class="exp-header-text">
+              <div class="exp-date">Fév. 2022</div>
+              <h3 class="exp-title">Stagiaire</h3>
+              <div class="exp-company">Atelier du Pont</div>
+            </div>
+          </div>
+          <p class="exp-desc">Immersion totale au sein d'une agence d'architecture de premier plan. Observation de la chaîne de valeur complète : de la genèse créative et conceptuelle jusqu'à la présentation finale des projets aux clients.</p>
+          <div class="exp-skills">
+            <span>Architecture</span><span>Créativité</span><span>Design</span>
+          </div>
+          <div class="exp-location">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            9 Impasse Lamier, 75011 Paris
+            <a href="https://www.atelierdupont.fr" target="_blank" class="exp-link">atelierdupont.fr ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PASSIONS -->
+  <section class="section passions dark-section" id="passions">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">04 — Passions</span>
+        <h2 class="section-title">Ce qui me <em>définit</em>.</h2>
+      </div>
+      <div class="passions-grid">
+
+        <div class="passion-card large reveal-up">
+          <div class="passion-bg tennis"></div>
+          <div class="passion-content">
+            <div class="passion-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 2C6 2 4 8 4 12s2 10 8 10"/></svg>
+            </div>
+            <h3>Tennis & Fitness</h3>
+            <p>La rigueur du sport de haut niveau comme terrain d'entraînement mental — discipline, stratégie, dépassement de soi.</p>
+          </div>
+        </div>
+
+        <div class="passion-card reveal-up delay-1">
+          <div class="passion-bg photo"></div>
+          <div class="passion-content">
+            <div class="passion-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            </div>
+            <h3>Photographie</h3>
+            <p>Capter l'instant, composer la lumière. L'œil photographique comme extension du sens du détail.</p>
+          </div>
+        </div>
+
+        <div class="passion-card reveal-up delay-2">
+          <div class="passion-bg music"></div>
+          <div class="passion-content">
+            <div class="passion-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3>Musique</h3>
+            <p>Découverte et analyse de nouveaux sons — une curiosité permanente pour les univers sonores et les cultures qu'ils portent.</p>
+          </div>
+        </div>
+
+        <div class="passion-card reveal-up delay-3">
+          <div class="passion-bg travel"></div>
+          <div class="passion-content">
+            <div class="passion-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Voyages</h3>
+            <p>S'imprégner de nouvelles cultures, adopter d'autres perspectives — le voyage comme source d'ouverture et d'inspiration continue.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 — Contact</span>
+        <h2 class="section-title">Travaillons <em>ensemble</em>.</h2>
+      </div>
+      <div class="contact-inner">
+        <div class="contact-text reveal-left">
+          <p class="lead">Vous avez un projet, une opportunité ou simplement envie d'échanger ? Je suis toujours ouvert à de nouvelles collaborations.</p>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/augustin-comar-550881389" target="_blank" class="social-btn linkedin">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://www.instagram.com/augustin_cmr/" target="_blank" class="social-btn instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              Instagram
+            </a>
+            <a href="https://open.spotify.com/user/levrzxl1oxq5yo1n1d7dpx7l3?si=90bd569e93a34a54" target="_blank" class="social-btn spotify">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+              Spotify
+            </a>
+          </div>
+        </div>
+        <div class="contact-card glass reveal-right">
+          <div class="contact-card-header">Envoyer un message</div>
+          <div class="contact-field">
+            <label>Nom</label>
+            <input type="text" placeholder="Votre nom" />
+          </div>
+          <div class="contact-field">
+            <label>Email</label>
+            <input type="email" placeholder="votre@email.com" />
+          </div>
+          <div class="contact-field">
+            <label>Message</label>
+            <textarea placeholder="Votre message..." rows="4"></textarea>
+          </div>
+          <button class="btn btn-primary full-width">Envoyer ↗</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">AC</div>
+        <div class="footer-name">Augustin Comar</div>
+        <div class="footer-sub">Étudiant IÉSEG · Paris</div>
+      </div>
+      <div class="footer-links">
+        <a href="#about">À propos</a>
+        <a href="#education">Formation</a>
+        <a href="#experience">Expériences</a>
+        <a href="#passions">Passions</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/augustin-comar-550881389" target="_blank" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://www.instagram.com/augustin_cmr/" target="_blank" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://open.spotify.com/user/levrzxl1oxq5yo1n1d7dpx7l3?si=90bd569e93a34a54" target="_blank" aria-label="Spotify">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Augustin Comar — Tous droits réservés.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
